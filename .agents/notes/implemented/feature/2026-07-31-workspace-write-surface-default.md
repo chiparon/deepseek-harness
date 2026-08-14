@@ -26,10 +26,10 @@ The keyless shipped-TUI pseudo-terminal smoke boots the real Loader tree, reads 
 
 **Leave the TUI unrestricted and change only the browser fallback.** Rejected because it preserves the unexplained surface difference and leaves a fresh terminal session with the authority this decision removes.
 
-**Add a terminal approval dialog in the same change.** Rejected as a separate interaction and lifecycle decision. The TUI has no `approval/request` answerer, so a one-shot automatic escalation currently settles unavailable and fails closed; a user who needs wider authority can deliberately select another preset through `/permission`.
+**Add a terminal approval dialog in the same change.** Rejected as a separate interaction and lifecycle decision. The [named current-core TUI profile](../architecture/2026-08-14-named-current-core-tui-profile.md) now mounts an exact-root `approval/request` answerer independently; its allow-once and reject choices leave policy in the shared approval service, while `/permission` remains the deliberate preset-selection path.
 
 ## Consequences
 
 Fresh sessions can modify the active workspace and temporary roots without extra prompts, while an attempted mutation elsewhere is denied before it reaches the target. Full access remains available by explicit selection, and browser selection retains its acknowledgement dialog. Stored user defaults and logged session permissions are not rewritten.
 
-The browser-backed headless entry inherits the Web composition and therefore the same default. The TUI's missing approval answerer is a deliberate limitation of this change: automatic wider retries fail closed there instead of displaying a permission question.
+The browser-backed headless entry inherits the Web composition and therefore the same default. The named TUI profile supplies its exact-root approval answerer without moving policy ownership out of the shared approval service.

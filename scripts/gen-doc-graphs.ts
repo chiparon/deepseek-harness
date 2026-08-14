@@ -278,6 +278,22 @@ const SERVICE_ROLES: ServiceRole[] = [
     note: 'UI front ends provide the active human-answer provider; tool-ask-user pauses a tool call on the provider-neutral ask() promise.',
   },
   {
+    key: 'tui',
+    pkg: 'tui',
+    title: 'Terminal-local overlay interaction',
+    mode: 'seam',
+    implementations: ['tui'],
+    note: 'The mounted terminal provides one exact-Agent overlay service; effect-scoped plugins queue live components without receiving the pi-tui tree, focus controller, terminal, or agent protocols.',
+  },
+  {
+    key: 'tuiPrompt',
+    pkg: 'tui',
+    title: 'Terminal prompt value registry',
+    mode: 'core',
+    consumers: ['tui'],
+    note: 'Owns globally unique effect-scoped prompt fragments and coalesced change notifications; the TUI renderer interpolates the current trusted values.',
+  },
+  {
     key: 'planMode',
     pkg: 'plan-mode',
     title: 'Plan collaboration state',

@@ -54,7 +54,7 @@ Beyond the committed tests, both surfaces were driven against a real key from th
 
 **Duplicate the shared rows into both overlays instead of promoting them.** Rejected on the one-home rule: three of the new rows would exist twice with no reason for the copies to diverge, and the next roster change would have to remember both.
 
-**Sandbox the TUI in the same change.** Rejected as a separate decision that does not belong in a roster change: the TUI mounts unrestricted executors, and replacing them alters what an existing surface does rather than what it offers. That decision needs its own evidence — not least because the TUI has no `approval/request` answerer, so an escalation there fails closed instead of prompting.
+**Sandbox the TUI in the same change.** Rejected as a separate decision that does not belong in a roster change: changing execution authority alters what an existing surface does rather than what it offers. The shared sandbox posture is owned by the [workspace-write default decision](2026-07-31-workspace-write-surface-default.md), while the [named current-core TUI profile](../architecture/2026-08-14-named-current-core-tui-profile.md) owns its exact-root `approval/request` answerer and lifecycle.
 
 **Enable Code Mode.** Its trust posture is bash-equivalent by design and its tool calls pass the same `tools/pre-execute` gate as bash, so it is not the same call as the model-code tools above. Rejected here anyway: `both` changes every model-visible request on both surfaces, and `code` replaces the wire rather than adding to it — either is a presentation decision, not a roster one.
 

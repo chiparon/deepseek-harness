@@ -22,6 +22,12 @@ npx @deepseek-ai/dsh web
 
 该命令会启动 Web UI，默认地址为 `http://127.0.0.1:3080`。详见 [Web UI 指南](docs/user/guide/index.md)。
 
+如需交互式终端，请运行：
+
+```sh
+npx @deepseek-ai/dsh --profile tui
+```
+
 ### 从源码运行
 
 如需从仓库源码运行：
@@ -33,6 +39,8 @@ pnpm install
 pnpm run build
 pnpm dsh web
 ```
+
+同一份源码也可通过 `pnpm dsh --profile tui` 启动终端 profile。
 
 ## 社区与支持
 

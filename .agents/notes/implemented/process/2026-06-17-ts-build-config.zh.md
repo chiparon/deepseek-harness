@@ -63,7 +63,7 @@ pnpm run clean:
 tsx scripts/clean.ts
 ```
 
-源码模式 demo 通过各自声明的 TypeScript 启动器和根路径映射运行。`dsh` TUI 链使用 Node 原生转换及应用自有的路径 loader，Web demo 在进入同一条 CLI 源码链路前先构建所需产物，其他源码 demo 继续使用 tsx。
+源码模式 demo 通过各自声明的 TypeScript 启动器和根路径映射运行。`dsh` CLI 源码链路（包括具名 TUI profile）在 plain Node 下通过 tsx 的 ESM import hook 运行；Web demo 在进入同一条 CLI 源码链路前先构建所需产物，其他源码 demo 继续使用 tsx。[源码启动决策](../architecture/2026-07-29-dsh-source-launch-tsx-esm.md)持有这项运行时约定。
 
 ## 曾考虑的替代方案
 

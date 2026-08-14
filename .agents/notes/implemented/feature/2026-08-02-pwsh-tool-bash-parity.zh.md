@@ -33,4 +33,4 @@ Status: implemented
 - `@deepseek-ai/dsh-shell-env` 成为新的交付包；`dsh-tool-bash` 的 `dshHome` 配置迁往那里，因此挂载 shell 工具的组合也必须挂载 `shell-env`（主干组合包已如此）。
 - Windows 专属语义（CRLF 归一化、强制终止 exit-1/signal-null、仅 POSIX 的自信号）一如既往由测试钉住。
 - pwsh 工具的逐文件覆盖率门禁由可脚本化的 fake 执行器套件（`tests/tools.spec.ts`）承担；真实 pwsh 的集成与 Loader 组合套件在无 `pwsh` 的宿主自跳过，与 bash 套件的分工一致。
-- 路线图提案的 parity 阶段已交付；terminal 卡呈现阶段随 [pwsh UI 呈现与 bash 对齐](2026-08-05-pwsh-ui-bash-parity.md) 决策交付（TUI 本身已移除），剩余阶段是 Windows 默认组合。
+- 路线图中的 parity、terminal 卡呈现与 Windows 默认组合阶段分别由本决策、[pwsh UI 呈现与 bash 对齐](2026-08-05-pwsh-ui-bash-parity.md)和 [Windows 默认使用 pwsh](2026-08-01-windows-pwsh-default.md)交付。[具名的当前核心 TUI profile](../architecture/2026-08-14-named-current-core-tui-profile.md)与 Web 消费同一份提供方无关 terminal 卡视图。

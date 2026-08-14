@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-14-named-current-core-tui-profile.md
+2026-08-14-named-current-core-tui-profile.md: 655354cc61502940f3edd1e5a4b7164ca6b33e50
+2026-08-14-named-current-core-tui-profile.zh.md: 2d794d6c4b6919ac8e7c736cdf0379fc3747a7f0

@@ -22,6 +22,12 @@ npx @deepseek-ai/dsh web
 
 The command starts the Web UI, served at `http://127.0.0.1:3080` by default. See [Web UI guide](docs/user/guide/index.md).
 
+For an interactive terminal instead, run:
+
+```sh
+npx @deepseek-ai/dsh --profile tui
+```
+
 ### Run from source
 
 To run from a repository checkout:
@@ -33,6 +39,8 @@ pnpm install
 pnpm run build
 pnpm dsh web
 ```
+
+The terminal profile is available from the same checkout with `pnpm dsh --profile tui`.
 
 ## Community and support
 

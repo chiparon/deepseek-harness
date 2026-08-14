@@ -18,7 +18,7 @@ Status: implemented
 
 ### TUI 实时路径
 
-原 TUI 的 `renderEvent` 分支曾在 `turn/start` 清空本地计划面板、在 `todo/write` 替换之，其重建路径在回放前重置面板，使冷恢复收敛到同一规则；该包其后已被移除（[移除 TUI 包](../simplification/2026-08-04-remove-tui-package.md)）。
+当前 TUI 的 `renderEvent` 分支在 `turn/start` 清空本地计划面板、在 `todo/write` 替换之，其重建路径在回放前重置面板，使冷恢复收敛到同一规则。期间的移除仍作为[已归档的历史决策](../../archived/simplification/2026-08-04-remove-tui-package.md)保留。
 
 ## 考虑过的替代方案
 

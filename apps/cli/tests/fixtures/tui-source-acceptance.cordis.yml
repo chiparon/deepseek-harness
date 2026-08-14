@@ -1,0 +1,5 @@
+# Source launches do not produce the generated ./typert host artifacts that
+# the artifact plane scans. Keep this unrelated registry out of TUI smokes;
+# built-mode acceptance boots the shipped profile without this overlay.
+- id: typert-loader
+  disabled: true

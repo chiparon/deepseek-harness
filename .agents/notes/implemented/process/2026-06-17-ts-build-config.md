@@ -63,7 +63,7 @@ pnpm run clean:
 tsx scripts/clean.ts
 ```
 
-The source-mode demos run through their declared TypeScript launchers and the root paths map. The `dsh` TUI chain uses Node's native transform plus its app-owned paths loader, the Web demo builds its required artifacts before entering that same CLI source chain, and the other source demos continue to use tsx.
+The source-mode demos run through their declared TypeScript launchers and the root paths map. The `dsh` CLI source chain, including the named TUI profile, runs under plain Node with tsx's ESM import hook; the Web demo builds its required artifacts before entering that same CLI source chain, and the other source demos continue to use tsx. The [source-launch decision](../architecture/2026-07-29-dsh-source-launch-tsx-esm.md) owns this runtime contract.
 
 ## Alternatives considered
 
